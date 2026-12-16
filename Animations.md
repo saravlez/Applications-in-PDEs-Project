@@ -28,7 +28,7 @@
 ### Overcrowded (Crush) Scenario
 ![Lattice Crush](animations/lattice_crush.gif)
 
-*Persistent gridlock—opposing flows cancel each other out, panic saturates.*
+*Persistent gridlock: opposing flows cancel each other out; panic saturates.*
 
 ---
 
